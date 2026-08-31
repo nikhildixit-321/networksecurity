@@ -3,5 +3,7 @@ pandas
 numpy
 pymongo
 certifi
-
-##-e .
+scikit-learn
+dill
+pyaml
+-e .

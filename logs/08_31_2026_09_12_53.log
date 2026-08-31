@@ -1,0 +1,5 @@
+[2026-08-31 09:13:16,475] 14 root - INFO - initiate the data ingestion
+[2026-08-31 09:13:40,102] 76 root - INFO - Performed train test split on the dataframe
+[2026-08-31 09:13:40,102] 77 root - INFO - Exited split_data_as_train_test method of data_ingestion class
+[2026-08-31 09:13:40,103] 83 root - INFO - exporting train and test file path
+[2026-08-31 09:13:40,224] 91 root - INFO - exported train and test file path
