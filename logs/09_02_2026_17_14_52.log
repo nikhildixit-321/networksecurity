@@ -1,0 +1,20 @@
+[2026-09-02 17:14:55,268] 15 root - INFO - initiate the data ingestion
+[2026-09-02 17:15:00,267] 76 root - INFO - Performed train test split on the dataframe
+[2026-09-02 17:15:00,269] 77 root - INFO - Exited split_data_as_train_test method of data_ingestion class
+[2026-09-02 17:15:00,269] 83 root - INFO - exporting train and test file path
+[2026-09-02 17:15:00,360] 91 root - INFO - exported train and test file path
+[2026-09-02 17:15:00,360] 17 root - INFO - data initiation completed
+[2026-09-02 17:15:00,370] 22 root - INFO - initiate the data validation
+[2026-09-02 17:15:00,466] 30 root - INFO - required number of columns:31
+[2026-09-02 17:15:00,466] 31 root - INFO - data frame ha columns:31
+[2026-09-02 17:15:00,466] 30 root - INFO - required number of columns:31
+[2026-09-02 17:15:00,466] 31 root - INFO - data frame ha columns:31
+[2026-09-02 17:15:00,648] 24 root - INFO - data validation completed
+[2026-09-02 17:15:00,648] 27 root - INFO - data Transformation Started
+[2026-09-02 17:15:00,648] 61 root - INFO - entered initiate_data_transformation methord of datatansformation class
+[2026-09-02 17:15:00,648] 63 root - INFO - starting data transformaetion
+[2026-09-02 17:15:00,903] 48 root - INFO -  enter get_data_transformer_object methord transformer class
+[2026-09-02 17:15:00,905] 54 root - INFO - initiate KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-09-02 17:15:00,931] 44 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-02 17:15:00,936] 48 root - INFO - exited the save_object methord of mainutils class
+[2026-09-02 17:15:00,938] 31 root - INFO - data transformation completed

@@ -5,5 +5,5 @@ pymongo
 certifi
 scikit-learn
 dill
-pyaml
+PyYAML
 -e .
