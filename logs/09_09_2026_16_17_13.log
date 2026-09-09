@@ -1,0 +1,5 @@
+[2026-09-09 16:17:27,103] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-09 16:17:27,147] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-09 16:17:27,147] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-09 16:17:27,190] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-09 16:17:27,190] 136 root - INFO - Model trainer artifact: ModelTrainerArtifact(trained_model_file_path='artifacts\\09_09_2026_16_17_14\\model_trainer\\trained_model\\model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.9911845171749925, precision_score=0.9888799029518803, recall_score=0.993499898435913), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9745865268253328, precision_score=0.970281124497992, recall_score=0.9789303079416531))

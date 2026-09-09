@@ -1,0 +1,27 @@
+[2026-09-09 16:47:57,646] 16 root - INFO - initiate the data ingestion
+[2026-09-09 16:48:02,126] 76 root - INFO - Performed train test split on the dataframe
+[2026-09-09 16:48:02,126] 77 root - INFO - Exited split_data_as_train_test method of data_ingestion class
+[2026-09-09 16:48:02,126] 83 root - INFO - exporting train and test file path
+[2026-09-09 16:48:02,174] 91 root - INFO - exported train and test file path
+[2026-09-09 16:48:02,174] 18 root - INFO - data initiation completed
+[2026-09-09 16:48:02,180] 23 root - INFO - initiate the data validation
+[2026-09-09 16:48:02,228] 30 root - INFO - required number of columns:31
+[2026-09-09 16:48:02,229] 31 root - INFO - data frame ha columns:31
+[2026-09-09 16:48:02,229] 30 root - INFO - required number of columns:31
+[2026-09-09 16:48:02,229] 31 root - INFO - data frame ha columns:31
+[2026-09-09 16:48:02,324] 25 root - INFO - data validation completed
+[2026-09-09 16:48:02,324] 28 root - INFO - data Transformation Started
+[2026-09-09 16:48:02,324] 61 root - INFO - entered initiate_data_transformation methord of datatansformation class
+[2026-09-09 16:48:02,324] 63 root - INFO - starting data transformaetion
+[2026-09-09 16:48:02,393] 48 root - INFO -  enter get_data_transformer_object methord transformer class
+[2026-09-09 16:48:02,394] 54 root - INFO - initiate KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-09-09 16:48:02,404] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-09 16:48:02,406] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-09 16:48:02,407] 32 root - INFO - data transformation completed
+[2026-09-09 16:48:02,408] 39 root - INFO - model training started
+[2026-09-09 16:48:29,775] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-09 16:48:29,796] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-09 16:48:29,796] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-09 16:48:29,810] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-09 16:48:29,810] 146 root - INFO - Model trainer artifact: ModelTrainerArtifact(trained_model_file_path='artifacts\\09_09_2026_16_47_57\\model_trainer\\trained_model\\model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.9910435745194727, precision_score=0.9861806529140797, recall_score=0.9959546925566343), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9767820773930753, precision_score=0.965378421900161, recall_score=0.9884583676834295))
+[2026-09-09 16:48:29,817] 42 root - INFO - model training completed
