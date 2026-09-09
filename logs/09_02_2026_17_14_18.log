@@ -1,6 +1,0 @@
-[2026-09-02 17:14:18,822] 61 root - INFO - entered initiate_data_transformation methord of datatansformation class
-[2026-09-02 17:14:18,822] 63 root - INFO - starting data transformaetion
-[2026-09-02 17:14:18,872] 48 root - INFO -  enter get_data_transformer_object methord transformer class
-[2026-09-02 17:14:18,872] 54 root - INFO - initiate KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
-[2026-09-02 17:14:18,901] 44 root - INFO - entered the save_ojbect methord of minutils class
-[2026-09-02 17:14:18,906] 48 root - INFO - exited the save_object methord of mainutils class
