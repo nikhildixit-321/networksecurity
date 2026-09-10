@@ -13,8 +13,6 @@ from networksecurity.utils.ml_utils.metric.classification_metric import get_clas
 from networksecurity.utils.ml_utils.model.estimator import NetworkModel
 
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import r2_score
-from sklearn.neighbors import KNeighborsClassifier
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import (
     AdaBoostClassifier,
@@ -23,16 +21,33 @@ from sklearn.ensemble import (
 )
 import mlflow
 
+import dagshub
+
+
 class ModelTrainer:
     def __init__(self,model_trainer_config:ModelTrainerConfig,data_transformation_artifact:DataTransformationArtifact):
         try:
             self.model_trainer_config = model_trainer_config
             self.data_transformation_artifact = data_transformation_artifact
+            self._tracking_initialized = False
 
         except Exception as e:
             raise NetworkSecurityException(e,sys)
     def track_mlflow(self, best_model, classification_metric):
         """Log the selected model and its metrics to the local MLflow store."""
+        if not self._tracking_initialized:
+            try:
+                dagshub.init(
+                    repo_owner="nikhildixit525",
+                    repo_name="networksecurity",
+                    mlflow=True,
+                )
+            except Exception as e:
+                logging.warning(
+                    "DagsHub initialization failed; using the current MLflow tracking "
+                    f"configuration instead. Error: {e}"
+                )
+            self._tracking_initialized = True
         with mlflow.start_run():
             mlflow.log_metric("f1_score", classification_metric.f1_score)
             mlflow.log_metric("precision_score", classification_metric.precision_score)
@@ -135,6 +150,10 @@ class ModelTrainer:
             save_object(
                 "final_model/model.pkl",
                 best_model
+            )
+            save_object(
+                "final_model/preprocessor.pkl",
+                preprocessor
             )
     
             model_trainer_artifact = ModelTrainerArtifact(

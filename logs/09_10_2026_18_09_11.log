@@ -1,0 +1,35 @@
+[2026-09-10 18:09:16,189] 16 root - INFO - initiate the data ingestion
+[2026-09-10 18:09:21,219] 76 root - INFO - Performed train test split on the dataframe
+[2026-09-10 18:09:21,219] 77 root - INFO - Exited split_data_as_train_test method of data_ingestion class
+[2026-09-10 18:09:21,219] 83 root - INFO - exporting train and test file path
+[2026-09-10 18:09:21,268] 91 root - INFO - exported train and test file path
+[2026-09-10 18:09:21,268] 18 root - INFO - data initiation completed
+[2026-09-10 18:09:21,275] 23 root - INFO - initiate the data validation
+[2026-09-10 18:09:21,351] 30 root - INFO - required number of columns:31
+[2026-09-10 18:09:21,351] 31 root - INFO - data frame ha columns:31
+[2026-09-10 18:09:21,351] 30 root - INFO - required number of columns:31
+[2026-09-10 18:09:21,351] 31 root - INFO - data frame ha columns:31
+[2026-09-10 18:09:21,524] 25 root - INFO - data validation completed
+[2026-09-10 18:09:21,524] 28 root - INFO - data Transformation Started
+[2026-09-10 18:09:21,524] 61 root - INFO - entered initiate_data_transformation methord of datatansformation class
+[2026-09-10 18:09:21,524] 63 root - INFO - starting data transformaetion
+[2026-09-10 18:09:21,636] 48 root - INFO -  enter get_data_transformer_object methord transformer class
+[2026-09-10 18:09:21,637] 54 root - INFO - initiate KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-09-10 18:09:21,649] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-10 18:09:21,652] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-10 18:09:21,653] 32 root - INFO - data transformation completed
+[2026-09-10 18:09:21,654] 39 root - INFO - model training started
+[2026-09-10 18:09:36,449] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[2026-09-10 18:09:36,457] 107 dagshub - INFO - Accessing as nikhildixit525
+[2026-09-10 18:09:43,324] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/nikhildixit525/networksecurity "HTTP/1.1 200 OK"
+[2026-09-10 18:09:46,458] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[2026-09-10 18:09:46,460] 107 dagshub - INFO - Initialized MLflow to track repo "nikhildixit525/networksecurity"
+[2026-09-10 18:09:46,460] 107 dagshub - INFO - Repository nikhildixit525/networksecurity initialized!
+[2026-09-10 18:11:56,202] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-10 18:11:56,256] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-10 18:11:56,256] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-10 18:11:56,303] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-10 18:11:56,303] 47 root - INFO - entered the save_ojbect methord of minutils class
+[2026-09-10 18:11:56,304] 51 root - INFO - exited the save_object methord of mainutils class
+[2026-09-10 18:11:56,304] 165 root - INFO - Model trainer artifact: ModelTrainerArtifact(trained_model_file_path='artifacts\\09_10_2026_18_09_16\\model_trainer\\trained_model\\model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.9908499389995933, precision_score=0.9870366619404497, recall_score=0.9946927944478465), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9801901743264659, precision_score=0.9770932069510269, recall_score=0.9833068362480127))
+[2026-09-10 18:11:56,304] 42 root - INFO - model training completed
