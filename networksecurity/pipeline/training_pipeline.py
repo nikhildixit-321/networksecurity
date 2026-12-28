@@ -32,6 +32,7 @@ import sys
 class TrainingPipeline:
     def __init__(self):
         self.training_pipeline_config = TrainingPipelineConfig()
+        self.s3_sync = S3Sync()
 
 
     def start_data_ingestion(self):
@@ -86,6 +87,9 @@ class TrainingPipeline:
    ## local artifact is going to s3 bucket 
     def sync_artifact_dir_to_s3(self):
         try:
+            if os.getenv("ENABLE_S3_SYNC", "false").lower() != "true":
+                logging.info("Skipping S3 artifact sync (ENABLE_S3_SYNC is not true).")
+                return
             aws_bucket_url = f"s3://{TRAINING_BUCKET_NAME}/artifact/{self.training_pipeline_config.timestamp}"
             self.s3_sync.sync_folder_to_s3(folder = self.training_pipeline_config.artifact_dir,aws_bucket_url=aws_bucket_url)
         except Exception as e:
@@ -93,6 +97,9 @@ class TrainingPipeline:
    ## local final model 
     def sync_saved_model_dir_to_s3(self):
         try:
+            if os.getenv("ENABLE_S3_SYNC", "false").lower() != "true":
+                logging.info("Skipping S3 model sync (ENABLE_S3_SYNC is not true).")
+                return
             aws_bucket_url = f"s3://{TRAINING_BUCKET_NAME}/final_model/{self.training_pipeline_config.timestamp}"
             self.s3_sync.sync_folder_to_s3(folder = self.training_pipeline_config.model_dir,aws_bucket_url=aws_bucket_url)
         except Exception as e:
@@ -107,7 +114,7 @@ class TrainingPipeline:
 
             model_trainer_artifact = self.start_model_trainer(data_transformation_artifact=data_transfomation_artifact)
             self.sync_artifact_dir_to_s3()
-            self.sync_saved_model_dir_to_s3
+            self.sync_saved_model_dir_to_s3()
             return model_trainer_artifact
         except Exception as e:
             raise NetworkSecurityException(e,sys)
